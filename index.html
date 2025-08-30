@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Product preview card component</title>
+  </head>
+  <body>
+    <main
+      class="min-vh-100 d-flex align-items-center justify-content-center py-5"
+    >
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-sm-10 col-md-9 col-lg-8 col-xl-7">
+            <div class="card border-0 rounded-4 shadow-sm overflow-hidden">
+              <div class="row g-0 align-items-stretch">
+                <!-- card image -->
+                <div class="col-12 col-sm-6">
+                  <picture>
+                    <source
+                      media="(min-width: 576px)"
+                      srcset="./images/image-product-desktop.jpg"
+                    />
+                    <img
+                      src="./images/image-product-mobile.jpg"
+                      class="img-fluid w-100 h-100 object-fit-cover"
+                      alt="Gabrielle Essence Eau De Parfum bottle on leaves"
+                    />
+                  </picture>
+                </div>
+
+                <!--Card Content -->
+                <div class="col-12 col-sm-6">
+                  <div class="p-4 p-sm-5">
+                    <p
+                      class="product-perfume text-uppercase text-secondary tracking small mb-4"
+                    >
+                      Perfume
+                    </p>
+
+                    <h1 class="product-title fraunces fw-bold lh-sm fs-1 mb-4">
+                      Gabrielle Essence Eau De Parfum
+                    </h1>
+
+                    <p class="product-desc text-secondary mb-4">
+                      A floral, solar and voluptuous interpretation composed by
+                      Olivier Polge, Perfumer-Creator for the House of CHANEL.
+                    </p>
+
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                      <span class="new fraunces fs-2 fw-bold text-green"
+                        >$149.99</span
+                      >
+                      <span class="old text-muted text-decoration-line-through"
+                        >$169.99</span
+                      >
+                    </div>
+
+                    <button
+                      class="btn btn-success w-100 py-3 d-flex align-items-center justify-content-center gap-2 cursor-pointer"
+                    >
+                      <img
+                        src="./images/icon-cart.svg"
+                        alt=""
+                        aria-hidden="true"
+                      />
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

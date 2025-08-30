@@ -1,0 +1,70 @@
+body {
+  background: #f2eae2;
+}
+.product-card {
+  width: 350px;
+  height: 750px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.product-image {
+  width: 350px !important;
+  height: 342px;
+  display: block;
+  object-fit: cover; /* optional, keeps it neat */
+}
+.product-perfume {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: 5px;
+  color: #6c7289;
+}
+.product-title {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  color: #1c232b;
+}
+.product-desc {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 160%;
+  color: #6c7289;
+  margin-bottom: 16px;
+}
+.new {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  color: #3d8168;
+}
+.old {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 120%;
+  color: #6c7289;
+}
+.btn {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 110%;
+  color: #ffffff;
+  margin-top: 32px;
+}
+btn:hover {
+  background: #1a4032;
+}
